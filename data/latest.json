@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T07:53:14.398Z",
+  "updatedAt": "2026-11-28T17:35:08.259Z",
   "activeTracks": [
     "東京",
     "京都"
@@ -76,7 +76,6 @@
       "moistureCorner": 12.2,
       "moistureMeasuredAt": "2026-11-28T05:00:00+09:00",
       "note": "表示日は芝クッション値・含水率の共通測定日。馬場状態の発表日はconditionObservedAt。",
-      "conditionSourceUrl": "https://www.jra.go.jp/JRADB/accessJ.html",
       "history": [
         {
           "date": "2026-11-27",
@@ -84,7 +83,8 @@
           "cushionMeasuredAt": "2026-11-27T09:00:00+09:00",
           "moistureFinish": 14.7,
           "moistureCorner": 14.4,
-          "moistureMeasuredAt": "2026-11-27T08:30:00+09:00"
+          "moistureMeasuredAt": "2026-11-27T08:30:00+09:00",
+          "condition": "良"
         },
         {
           "date": "2026-11-28",
@@ -92,12 +92,11 @@
           "cushionMeasuredAt": "2026-11-28T07:00:00+09:00",
           "moistureFinish": 13.8,
           "moistureCorner": 12.2,
-          "moistureMeasuredAt": "2026-11-28T05:00:00+09:00",
-          "condition": "良"
+          "moistureMeasuredAt": "2026-11-28T05:00:00+09:00"
         }
       ],
       "cushionMeasuredAt": "2026-11-28T07:00:00+09:00",
-      "conditionObservedAt": "2026-11-28"
+      "conditionObservedAt": "2026-11-27"
     },
     "京都": {
       "course": "京都",
@@ -115,7 +114,6 @@
       "moistureCorner": 9.3,
       "moistureMeasuredAt": "2026-11-28T06:00:00+09:00",
       "note": "表示日は芝クッション値・含水率の共通測定日。馬場状態の発表日はconditionObservedAt。",
-      "conditionSourceUrl": "https://www.jra.go.jp/JRADB/accessJ.html",
       "history": [
         {
           "date": "2026-11-27",
@@ -123,7 +121,8 @@
           "cushionMeasuredAt": "2026-11-27T10:30:00+09:00",
           "moistureFinish": 9.2,
           "moistureCorner": 8.7,
-          "moistureMeasuredAt": "2026-11-27T10:30:00+09:00"
+          "moistureMeasuredAt": "2026-11-27T10:30:00+09:00",
+          "condition": "良"
         },
         {
           "date": "2026-11-28",
@@ -131,12 +130,11 @@
           "cushionMeasuredAt": "2026-11-28T07:00:00+09:00",
           "moistureFinish": 9.5,
           "moistureCorner": 9.3,
-          "moistureMeasuredAt": "2026-11-28T06:00:00+09:00",
-          "condition": "良"
+          "moistureMeasuredAt": "2026-11-28T06:00:00+09:00"
         }
       ],
       "cushionMeasuredAt": "2026-11-28T07:00:00+09:00",
-      "conditionObservedAt": "2026-11-28"
+      "conditionObservedAt": "2026-11-27"
     }
   }
 }
