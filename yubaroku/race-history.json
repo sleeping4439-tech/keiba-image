@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-24T04:56:01.490172+00:00",
+  "updatedAt": "2026-12-01T09:32:01.685784+00:00",
   "horses": [
     {
       "horseId": "2022103639",
@@ -200,6 +200,17 @@
       "name": "マスカレードボール",
       "races": [
         {
+          "date": "2026-11-29",
+          "name": "ジャパンC(GI)",
+          "course": "東京",
+          "surface": "芝",
+          "distance": "2400",
+          "finish": "4",
+          "time": "2:23.2",
+          "last3f": "35.1",
+          "positions": "6-6-6-5"
+        },
+        {
           "date": "2026-11-01",
           "name": "天皇賞(秋)(GI)",
           "course": "東京",
@@ -328,19 +339,19 @@
       "name": "カーヌスティ",
       "state": "ok",
       "raceCount": 17,
-      "checkedAt": "2026-11-24T04:55:53.164222+00:00"
+      "checkedAt": "2026-12-01T09:31:53.379329+00:00"
     },
     {
       "name": "ダノンデサイル",
       "state": "error",
       "reason": "Horse search returned 0 exact IDs; manual ID confirmation required",
-      "checkedAt": "2026-11-24T04:56:01.490130+00:00"
+      "checkedAt": "2026-12-01T09:32:01.685730+00:00"
     },
     {
       "name": "マスカレードボール",
       "state": "ok",
-      "raceCount": 11,
-      "checkedAt": "2026-11-24T04:55:48.604644+00:00"
+      "raceCount": 12,
+      "checkedAt": "2026-12-01T09:31:48.939550+00:00"
     }
   ]
 }
