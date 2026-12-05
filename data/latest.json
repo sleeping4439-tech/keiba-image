@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:51:51.731Z",
+  "updatedAt": "2026-12-05T18:02:13.188Z",
   "activeTracks": [
     "中山",
     "中京",
@@ -177,7 +177,6 @@
       "moistureCorner": 10.8,
       "moistureMeasuredAt": "2026-12-05T05:30:00+09:00",
       "note": "表示日は芝クッション値・含水率の共通測定日。馬場状態の発表日はconditionObservedAt。",
-      "conditionSourceUrl": "https://www.jra.go.jp/JRADB/accessJ.html",
       "history": [
         {
           "date": "2026-12-04",
@@ -185,7 +184,8 @@
           "cushionMeasuredAt": "2026-12-04T10:30:00+09:00",
           "moistureFinish": 10.4,
           "moistureCorner": 11.3,
-          "moistureMeasuredAt": "2026-12-04T10:30:00+09:00"
+          "moistureMeasuredAt": "2026-12-04T10:30:00+09:00",
+          "condition": "良"
         },
         {
           "date": "2026-12-05",
@@ -193,12 +193,11 @@
           "cushionMeasuredAt": "2026-12-05T07:00:00+09:00",
           "moistureFinish": 9.6,
           "moistureCorner": 10.8,
-          "moistureMeasuredAt": "2026-12-05T05:30:00+09:00",
-          "condition": "良"
+          "moistureMeasuredAt": "2026-12-05T05:30:00+09:00"
         }
       ],
       "cushionMeasuredAt": "2026-12-05T07:00:00+09:00",
-      "conditionObservedAt": "2026-12-05"
+      "conditionObservedAt": "2026-12-04"
     },
     "中京": {
       "course": "中京",
@@ -216,7 +215,6 @@
       "moistureCorner": 12,
       "moistureMeasuredAt": "2026-12-05T05:30:00+09:00",
       "note": "表示日は芝クッション値・含水率の共通測定日。馬場状態の発表日はconditionObservedAt。",
-      "conditionSourceUrl": "https://www.jra.go.jp/JRADB/accessJ.html",
       "history": [
         {
           "date": "2026-12-04",
@@ -224,7 +222,8 @@
           "cushionMeasuredAt": "2026-12-04T09:30:00+09:00",
           "moistureFinish": 13.4,
           "moistureCorner": 12.6,
-          "moistureMeasuredAt": "2026-12-04T09:30:00+09:00"
+          "moistureMeasuredAt": "2026-12-04T09:30:00+09:00",
+          "condition": "良"
         },
         {
           "date": "2026-12-05",
@@ -232,12 +231,11 @@
           "cushionMeasuredAt": "2026-12-05T06:30:00+09:00",
           "moistureFinish": 13.6,
           "moistureCorner": 12,
-          "moistureMeasuredAt": "2026-12-05T05:30:00+09:00",
-          "condition": "良"
+          "moistureMeasuredAt": "2026-12-05T05:30:00+09:00"
         }
       ],
       "cushionMeasuredAt": "2026-12-05T06:30:00+09:00",
-      "conditionObservedAt": "2026-12-05"
+      "conditionObservedAt": "2026-12-04"
     },
     "阪神": {
       "course": "阪神",
@@ -255,7 +253,6 @@
       "moistureCorner": 13.7,
       "moistureMeasuredAt": "2026-12-05T05:30:00+09:00",
       "note": "表示日は芝クッション値・含水率の共通測定日。馬場状態の発表日はconditionObservedAt。",
-      "conditionSourceUrl": "https://www.jra.go.jp/JRADB/accessJ.html",
       "history": [
         {
           "date": "2026-12-04",
@@ -263,7 +260,8 @@
           "cushionMeasuredAt": "2026-12-04T10:00:00+09:00",
           "moistureFinish": 15.2,
           "moistureCorner": 13.5,
-          "moistureMeasuredAt": "2026-12-04T10:00:00+09:00"
+          "moistureMeasuredAt": "2026-12-04T10:00:00+09:00",
+          "condition": "良"
         },
         {
           "date": "2026-12-05",
@@ -271,12 +269,11 @@
           "cushionMeasuredAt": "2026-12-05T07:30:00+09:00",
           "moistureFinish": 14.5,
           "moistureCorner": 13.7,
-          "moistureMeasuredAt": "2026-12-05T05:30:00+09:00",
-          "condition": "良"
+          "moistureMeasuredAt": "2026-12-05T05:30:00+09:00"
         }
       ],
       "cushionMeasuredAt": "2026-12-05T07:30:00+09:00",
-      "conditionObservedAt": "2026-12-05"
+      "conditionObservedAt": "2026-12-04"
     }
   }
 }
