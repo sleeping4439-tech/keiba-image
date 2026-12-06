@@ -334,7 +334,7 @@ document.querySelectorAll('#lapPeriodTabs button').forEach(button=>button.addEve
 }));
 document.getElementById('lapRefresh').addEventListener('click',()=>renderLapPopup(true));
 document.getElementById('recordInfoClose').addEventListener('click',()=>recordInfoDialog.close());
-const ALL_JRA_TRACKS=['東京','京都','新潟','札幌','函館','福島','中山','中京','阪神','小倉'];
+const ALL_JRA_TRACKS=['東京','京都','新潟','札幌','函館','福島','中山','阪神','中京','小倉'];
 const state={track:'東京',clockByTrack:{'東京':'超高速','京都':'超高速'},segment:'道中',loadByTrack:{'東京':{'道中':[0,0,0],'4角':[0,0,0],'直線':[0,0,0]},'京都':{'道中':[0,0,0],'4角':[0,0,0],'直線':[0,0,0]}},gripByTrack:{'東京':[false,false,false],'京都':[false,false,false]}};
 for(const track of ALL_JRA_TRACKS){state.clockByTrack[track]??='標準';state.loadByTrack[track]??={'道中':[0,0,0],'4角':[0,0,0],'直線':[0,0,0]};state.gripByTrack[track]??=[false,false,false]}
 Object.defineProperties(state,{clock:{get(){return this.clockByTrack[this.track]},set(value){this.clockByTrack[this.track]=value}},load:{get(){return this.loadByTrack[this.track]}},grip:{get(){return this.gripByTrack[this.track]}}});
