@@ -1,11 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T09:32:01.685784+00:00",
+  "updatedAt": "2026-12-08T06:52:35.808510+00:00",
   "horses": [
     {
       "horseId": "2022103639",
       "name": "カーヌスティ",
       "races": [
+        {
+          "date": "2026-12-06",
+          "name": "南総S(3勝クラス)",
+          "course": "中山",
+          "surface": "芝",
+          "distance": "1200",
+          "finish": "1",
+          "time": "1:06.8",
+          "last3f": "33.4",
+          "positions": "8-8"
+        },
         {
           "date": "2026-11-07",
           "name": "キビタキS(3勝クラス)",
@@ -338,20 +349,20 @@
     {
       "name": "カーヌスティ",
       "state": "ok",
-      "raceCount": 17,
-      "checkedAt": "2026-12-01T09:31:53.379329+00:00"
+      "raceCount": 18,
+      "checkedAt": "2026-12-08T06:52:27.642492+00:00"
     },
     {
       "name": "ダノンデサイル",
       "state": "error",
       "reason": "Horse search returned 0 exact IDs; manual ID confirmation required",
-      "checkedAt": "2026-12-01T09:32:01.685730+00:00"
+      "checkedAt": "2026-12-08T06:52:35.808439+00:00"
     },
     {
       "name": "マスカレードボール",
       "state": "ok",
       "raceCount": 12,
-      "checkedAt": "2026-12-01T09:31:48.939550+00:00"
+      "checkedAt": "2026-12-08T06:52:23.301173+00:00"
     }
   ]
 }
