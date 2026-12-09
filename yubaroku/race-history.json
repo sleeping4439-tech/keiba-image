@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:52:35.808510+00:00",
+  "updatedAt": "2026-12-09T16:08:07.811Z",
   "horses": [
     {
       "horseId": "2022103639",
@@ -343,6 +343,34 @@
           "positions": "10-10"
         }
       ]
+    },
+    {
+      "horseId": "2024106301",
+      "name": "リサナウト",
+      "races": [
+        {
+          "date": "2026-09-27",
+          "name": "サフラン賞(1勝クラス)",
+          "course": "中山",
+          "surface": "芝",
+          "distance": "1600",
+          "finish": "2",
+          "time": "1:36.1",
+          "last3f": "35.6",
+          "positions": "5-4-5"
+        },
+        {
+          "date": "2026-07-12",
+          "name": "2歳新馬",
+          "course": "福島",
+          "surface": "芝",
+          "distance": "1800",
+          "finish": "1",
+          "time": "1:49.9",
+          "last3f": "35.0",
+          "positions": "2-2-2-1"
+        }
+      ]
     }
   ],
   "status": [
@@ -363,6 +391,12 @@
       "state": "ok",
       "raceCount": 12,
       "checkedAt": "2026-12-08T06:52:23.301173+00:00"
+    },
+    {
+      "name": "リサナウト",
+      "state": "ok",
+      "raceCount": 2,
+      "checkedAt": "2026-12-09T16:08:07.811Z"
     }
   ]
 }
