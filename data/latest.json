@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:50:28.377Z",
+  "updatedAt": "2026-12-13T13:30:32.964Z",
   "activeTracks": [
     "中山",
     "中京",
@@ -164,18 +164,18 @@
     "中山": {
       "course": "中山",
       "condition": "稍重",
-      "meetingDate": "2026-12-12",
-      "observedAt": "2026-12-12",
+      "meetingDate": "2026-12-13",
+      "observedAt": "2026-12-13",
       "sourceUrl": "https://www.jra.go.jp/keiba/baba/index.html",
-      "cushion": 9.6,
+      "cushion": 9.4,
       "meetingNumber": 5,
-      "meetingDay": 3,
+      "meetingDay": 4,
       "weather": "曇",
       "rail": "A",
       "railDay": null,
       "moistureFinish": 11.1,
-      "moistureCorner": 13.1,
-      "moistureMeasuredAt": "2026-12-12T04:30:00+09:00",
+      "moistureCorner": 13.8,
+      "moistureMeasuredAt": "2026-12-13T06:00:00+09:00",
       "note": "表示日は芝クッション値・含水率の共通測定日。馬場状態の発表日はconditionObservedAt。",
       "history": [
         {
@@ -194,26 +194,34 @@
           "moistureFinish": 11.1,
           "moistureCorner": 13.1,
           "moistureMeasuredAt": "2026-12-12T04:30:00+09:00"
+        },
+        {
+          "date": "2026-12-13",
+          "cushion": 9.4,
+          "cushionMeasuredAt": "2026-12-13T07:00:00+09:00",
+          "moistureFinish": 11.1,
+          "moistureCorner": 13.8,
+          "moistureMeasuredAt": "2026-12-13T06:00:00+09:00"
         }
       ],
-      "cushionMeasuredAt": "2026-12-12T07:30:00+09:00",
+      "cushionMeasuredAt": "2026-12-13T07:00:00+09:00",
       "conditionObservedAt": "2026-12-11"
     },
     "中京": {
       "course": "中京",
       "condition": "重",
-      "meetingDate": "2026-12-12",
-      "observedAt": "2026-12-12",
+      "meetingDate": "2026-12-13",
+      "observedAt": "2026-12-13",
       "sourceUrl": "https://www.jra.go.jp/keiba/baba/index3.html",
-      "cushion": 9.2,
+      "cushion": 9.5,
       "meetingNumber": 4,
-      "meetingDay": 3,
+      "meetingDay": 4,
       "weather": "晴",
       "rail": "A",
       "railDay": null,
       "moistureFinish": 13.6,
-      "moistureCorner": 14.8,
-      "moistureMeasuredAt": "2026-12-12T05:30:00+09:00",
+      "moistureCorner": 12.2,
+      "moistureMeasuredAt": "2026-12-13T05:30:00+09:00",
       "note": "表示日は芝クッション値・含水率の共通測定日。馬場状態の発表日はconditionObservedAt。",
       "history": [
         {
@@ -232,26 +240,34 @@
           "moistureFinish": 13.6,
           "moistureCorner": 14.8,
           "moistureMeasuredAt": "2026-12-12T05:30:00+09:00"
+        },
+        {
+          "date": "2026-12-13",
+          "cushion": 9.5,
+          "cushionMeasuredAt": "2026-12-13T06:30:00+09:00",
+          "moistureFinish": 13.6,
+          "moistureCorner": 12.2,
+          "moistureMeasuredAt": "2026-12-13T05:30:00+09:00"
         }
       ],
-      "cushionMeasuredAt": "2026-12-12T07:00:00+09:00",
+      "cushionMeasuredAt": "2026-12-13T06:30:00+09:00",
       "conditionObservedAt": "2026-12-11"
     },
     "阪神": {
       "course": "阪神",
       "condition": "稍重",
-      "meetingDate": "2026-12-12",
-      "observedAt": "2026-12-12",
+      "meetingDate": "2026-12-13",
+      "observedAt": "2026-12-13",
       "sourceUrl": "https://www.jra.go.jp/keiba/baba/index2.html",
       "cushion": 9.2,
       "meetingNumber": 5,
-      "meetingDay": 3,
+      "meetingDay": 4,
       "weather": "晴",
       "rail": "A",
       "railDay": null,
-      "moistureFinish": 14.2,
-      "moistureCorner": 13.6,
-      "moistureMeasuredAt": "2026-12-12T05:30:00+09:00",
+      "moistureFinish": 14.3,
+      "moistureCorner": 13.8,
+      "moistureMeasuredAt": "2026-12-13T05:30:00+09:00",
       "note": "表示日は芝クッション値・含水率の共通測定日。馬場状態の発表日はconditionObservedAt。",
       "history": [
         {
@@ -270,9 +286,17 @@
           "moistureFinish": 14.2,
           "moistureCorner": 13.6,
           "moistureMeasuredAt": "2026-12-12T05:30:00+09:00"
+        },
+        {
+          "date": "2026-12-13",
+          "cushion": 9.2,
+          "cushionMeasuredAt": "2026-12-13T07:30:00+09:00",
+          "moistureFinish": 14.3,
+          "moistureCorner": 13.8,
+          "moistureMeasuredAt": "2026-12-13T05:30:00+09:00"
         }
       ],
-      "cushionMeasuredAt": "2026-12-12T07:30:00+09:00",
+      "cushionMeasuredAt": "2026-12-13T07:30:00+09:00",
       "conditionObservedAt": "2026-12-11"
     }
   }
