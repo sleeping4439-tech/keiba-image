@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T16:08:07.811Z",
+  "updatedAt": "2026-12-15T15:04:33.352413+00:00",
   "horses": [
     {
       "horseId": "2022103639",
@@ -376,27 +376,27 @@
   "status": [
     {
       "name": "カーヌスティ",
-      "state": "ok",
-      "raceCount": 18,
-      "checkedAt": "2026-12-08T06:52:27.642492+00:00"
+      "state": "error",
+      "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/horse/result/2022103639/",
+      "checkedAt": "2026-12-15T15:04:25.316175+00:00"
     },
     {
       "name": "ダノンデサイル",
       "state": "error",
-      "reason": "Horse search returned 0 exact IDs; manual ID confirmation required",
-      "checkedAt": "2026-12-08T06:52:35.808439+00:00"
+      "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/?pid=horse_list&word=%E3%83%80%E3%83%8E%E3%83%B3%E3%83%87%E3%82%B5%E3%82%A4%E3%83%AB",
+      "checkedAt": "2026-12-15T15:04:33.352370+00:00"
     },
     {
       "name": "マスカレードボール",
-      "state": "ok",
-      "raceCount": 12,
-      "checkedAt": "2026-12-08T06:52:23.301173+00:00"
+      "state": "error",
+      "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/horse/result/2022105519/",
+      "checkedAt": "2026-12-15T15:04:21.300197+00:00"
     },
     {
       "name": "リサナウト",
-      "state": "ok",
-      "raceCount": 2,
-      "checkedAt": "2026-12-09T16:08:07.811Z"
+      "state": "error",
+      "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/horse/result/2024106301/",
+      "checkedAt": "2026-12-15T15:04:29.336638+00:00"
     }
   ]
 }
