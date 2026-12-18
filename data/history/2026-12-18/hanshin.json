@@ -1,0 +1,32 @@
+{
+  "track": "阪神",
+  "course": "阪神",
+  "condition": "稍重",
+  "meetingDate": "2026-12-18",
+  "observedAt": "2026-12-18",
+  "sourceUrl": "https://www.jra.go.jp/keiba/baba/index2.html",
+  "cushion": 8.7,
+  "meetingNumber": 5,
+  "meetingDay": 5,
+  "weather": "晴",
+  "rail": "A",
+  "railDay": null,
+  "moistureFinish": 17.5,
+  "moistureCorner": 15,
+  "moistureMeasuredAt": "2026-12-18T10:00:00+09:00",
+  "note": "表示日は芝クッション値・含水率の共通測定日。馬場状態の発表日はconditionObservedAt。",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "cushion": 8.7,
+      "cushionMeasuredAt": "2026-12-18T10:00:00+09:00",
+      "moistureFinish": 17.5,
+      "moistureCorner": 15,
+      "moistureMeasuredAt": "2026-12-18T10:00:00+09:00",
+      "condition": "稍重"
+    }
+  ],
+  "cushionMeasuredAt": "2026-12-18T10:00:00+09:00",
+  "conditionObservedAt": "2026-12-18",
+  "archivedAt": "2026-12-18T12:50:51.626Z"
+}
