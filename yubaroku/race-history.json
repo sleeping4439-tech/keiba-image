@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T15:04:33.352413+00:00",
+  "updatedAt": "2026-12-22T02:20:38.790718+00:00",
   "horses": [
     {
       "horseId": "2022103639",
@@ -378,25 +378,25 @@
       "name": "カーヌスティ",
       "state": "error",
       "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/horse/result/2022103639/",
-      "checkedAt": "2026-12-15T15:04:25.316175+00:00"
+      "checkedAt": "2026-12-22T02:20:30.747702+00:00"
     },
     {
       "name": "ダノンデサイル",
       "state": "error",
       "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/?pid=horse_list&word=%E3%83%80%E3%83%8E%E3%83%B3%E3%83%87%E3%82%B5%E3%82%A4%E3%83%AB",
-      "checkedAt": "2026-12-15T15:04:33.352370+00:00"
+      "checkedAt": "2026-12-22T02:20:38.790680+00:00"
     },
     {
       "name": "マスカレードボール",
       "state": "error",
       "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/horse/result/2022105519/",
-      "checkedAt": "2026-12-15T15:04:21.300197+00:00"
+      "checkedAt": "2026-12-22T02:20:26.725322+00:00"
     },
     {
       "name": "リサナウト",
       "state": "error",
       "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/horse/result/2024106301/",
-      "checkedAt": "2026-12-15T15:04:29.336638+00:00"
+      "checkedAt": "2026-12-22T02:20:34.768994+00:00"
     }
   ]
 }
