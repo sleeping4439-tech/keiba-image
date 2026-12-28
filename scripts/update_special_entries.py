@@ -32,10 +32,10 @@ def race_info(a, match):
     grade = re.search(r"G[ⅠⅡⅢ123]|リステッド", grade)
     if grade:
         name += "（" + grade.group().replace("リステッド","L") + "）"
-    dist = re.search(r"(\d{3,4})メートル(芝|ダート)", raw)
+    dist = re.search(r"(\d{1,2},\d{3}|\d{3,4})\s*メートル\s*(芝|ダート)", raw)
     cls = re.search(r"(?:障害)?[234]歳(?:以上)?(?:[123]勝クラス|オープン)", raw)
     if cls: name += " " + cls.group()
-    if dist: name += " " + dist.group(1) + "（" + ("芝" if dist.group(2) == "芝" else "ダ") + "）"
+    if dist: name += " " + dist.group(1).replace(",","") + "（" + ("芝" if dist.group(2) == "芝" else "ダ") + "）"
     return {"date":f"{day[:4]}-{day[4:6]}-{day[6:]}","track":TRACKS[track],"number":int(num),"name":name,"code":match.group()}
 
 def identity(r): return (r["date"],r["track"],r["number"])
@@ -68,7 +68,7 @@ for key, race in found.items():
     except Exception as err:
         errors.append(f"{key}: {err}")
         races.setdefault(key,{**race,"entries":[]})
-if len(errors)==len(found): raise RuntimeError("All horse requests failed: "+"; ".join(errors))
+if errors and not any(r["date"] >= today.isoformat() and r.get("entries") for r in races.values()): raise RuntimeError("All horse requests failed: "+"; ".join(errors))
 FILE.parent.mkdir(parents=True, exist_ok=True)
 FILE.write_text(json.dumps({"schemaVersion":1,"races":sorted(races.values(),key=identity)},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 for err in errors: print("Warning:",err)
