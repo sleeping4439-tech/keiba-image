@@ -3,11 +3,17 @@
 <title>馬場履歴｜ゆ馬場</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f7faf7;color:#253329;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif}main{max-width:850px;margin:auto;padding:24px 16px 80px}a{color:#348253}header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}h1{font-size:25px;margin:0}.muted{color:#708075;font-size:13px;line-height:1.7}.card{background:#fff;border:1px solid #dce8df;border-radius:14px;padding:20px;margin:14px 0}button{font:inherit;border:1px solid #c5d8c9;border-radius:9px;background:#fff;padding:10px 14px;cursor:pointer}button.primary{background:#438b5d;color:white;border-color:#438b5d}button:disabled{opacity:.55;cursor:wait}label{display:block;font-weight:700;font-size:13px;margin:12px 0 6px}input,select,textarea{font:inherit;width:100%;border:1px solid #cbd9ce;border-radius:8px;padding:10px;background:white}textarea{min-height:100px;resize:vertical}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.record{width:100%;text-align:left;display:block;margin:8px 0}.hidden{display:none!important}.pill{font-size:12px;background:#edf5ef;border-radius:20px;padding:5px 10px}.error{color:#a03232}.status{min-height:20px;margin:12px 0;font-size:13px}@media(max-width:540px){.grid{grid-template-columns:1fr}.card{padding:16px}}
-.coursePreview{margin:14px 0;background:#f8fbf7;border:1px solid #dce8df;border-radius:12px;padding:12px}.coursePreview svg{display:block;width:100%;height:auto;max-height:420px}.courseTools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.courseTools fieldset{border:1px solid #dce8df;border-radius:9px;min-width:0;padding:10px}.courseTools legend{font-weight:700;font-size:13px}.courseTools label{font-weight:500;margin:8px 0 3px}.courseTools select{padding:7px}.gripControls{display:flex;gap:18px;flex-wrap:wrap;margin:12px 0}.gripControls label{display:flex;align-items:center;gap:6px;margin:0}.gripControls input{width:auto}.courseActions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.courseHint{font-size:12px;color:#708075;line-height:1.6}@media(max-width:540px){.courseTools{grid-template-columns:1fr}}</style></head><body><main><header><div><h1>馬場履歴</h1><div class="muted">日付・競馬場ごとの分析記録（非公開）</div></div><a href="./index.html">ゆ馬場に戻る →</a></header>
+.coursePreview{margin:14px 0;background:#f8fbf7;border:1px solid #dce8df;border-radius:12px;padding:12px}.coursePreview svg{display:block;width:100%;height:auto;max-height:420px}.courseTools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.courseTools fieldset{border:1px solid #dce8df;border-radius:9px;min-width:0;padding:10px}.courseTools legend{font-weight:700;font-size:13px}.courseTools label{font-weight:500;margin:8px 0 3px}.courseTools select{padding:7px}.gripControls{display:flex;gap:18px;flex-wrap:wrap;margin:12px 0}.gripControls label{display:flex;align-items:center;gap:6px;margin:0}.gripControls input{width:auto}.courseActions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.courseHint{font-size:12px;color:#708075;line-height:1.6}@media(max-width:540px){.courseTools{grid-template-columns:1fr}}
+.history-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}.history-heading h2{margin:0}.calendar-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:16px 0 10px}.calendar-toolbar button{padding:8px 13px;min-height:42px}.calendar-month{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.calendar-weekday{text-align:center;color:#708075;font-size:12px;padding:5px 0}.calendar-weekday:first-child,.calendar-day.sun .day-number{color:#aa4d50}.calendar-weekday:nth-child(7),.calendar-day.sat .day-number{color:#396e9a}.calendar-day{min-width:0;min-height:56px;padding:7px 2px 5px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;border:1px solid #e5ebe6;border-radius:8px;color:#718076;font-variant-numeric:tabular-nums;background:#fff}.calendar-day.has-record{background:#edf5ef;border-color:#b9d3c0;color:#253329;font-weight:700}.calendar-day[aria-pressed=true]{background:#438b5d;border-color:#438b5d;color:#fff}.calendar-day[aria-pressed=true] .day-number{color:#fff}.calendar-day:focus-visible{outline:2px solid #275b3a;outline-offset:2px}.calendar-marker{font-size:10px;line-height:1.2;white-space:nowrap;color:#348253;display:flex;align-items:center;gap:3px}.calendar-marker::before{content:'';width:5px;height:5px;border-radius:50%;background:currentColor}.calendar-day[aria-pressed=true] .calendar-marker{color:#fff}.calendar-blank{min-height:56px}.calendar-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}.calendar-meta .calendar-marker{font-size:12px}.calendar-track{margin-top:16px}.calendar-track select{max-width:320px}.calendar-meta button,.history-heading button{font-size:12px;padding:8px 10px}.history-selection{margin:12px 0 0}@media(max-width:540px){.calendar-grid{gap:3px}.calendar-day,.calendar-blank{min-height:48px}.calendar-day{font-size:15px;padding:5px 1px;gap:3px}.calendar-marker{font-size:10px}.calendar-toolbar{margin-top:12px}.calendar-month{font-size:17px}}
+</style></head><body><main><header><div><h1>馬場履歴</h1><div class="muted">日付・競馬場ごとの分析記録（非公開）</div></div><a href="./index.html">ゆ馬場に戻る →</a></header>
 <section id="setup" class="card hidden"><h2>初期設定待ち</h2><p class="muted">オンライン保存の接続設定がまだ完了していません。既存の「ゆ馬場」はこれまでどおり使えます。</p></section>
 <section id="auth" class="card hidden"><h2>本人確認</h2><p class="muted">履歴を閲覧・編集するにはGoogleアカウントでログインしてください。</p><button class="primary" id="login">Googleでログイン</button></section>
 <section id="app" class="hidden"><div class="row"><span id="userLabel" class="muted"></span><button id="logout">ログアウト</button></div>
-<section class="card"><h2>履歴を探す</h2><p class="muted">①競馬場を選択 → ②保存済みの日付を選択</p><div class="grid"><div><label for="historyTrack">競馬場</label><select id="historyTrack"><option value="">競馬場を選択</option></select></div><div><label for="historyDate">日付</label><select id="historyDate" disabled><option value="">先に競馬場を選択</option></select></div></div><p id="historySelectionInfo" class="muted"></p></section><div id="historyResults" class="hidden"><section class="card"><h2>保存済みの履歴</h2><p class="muted">この一覧にはログインした本人の記録だけが表示されます。</p><div class="row"><button id="reload">更新</button><span id="count" class="muted"></span></div><div id="list"></div></section>
+<section class="card"><div class="history-heading"><h2>履歴を探す</h2><button type="button" id="calendarLatest">最新の記録</button></div>
+<div class="calendar-toolbar"><button type="button" id="calendarPrev" aria-label="前の月">‹</button><strong id="calendarMonth" class="calendar-month" aria-live="polite"></strong><button type="button" id="calendarNext" aria-label="次の月">›</button></div>
+<div id="historyCalendar" class="calendar-grid" role="group" aria-label="馬場履歴カレンダー"></div>
+<div class="calendar-meta"><span class="calendar-marker">記録あり</span><span class="muted" id="calendarMonthCount"></span></div>
+<input type="hidden" id="historyDate"><div id="calendarTrack" class="calendar-track hidden"><label for="historyTrack">競馬場</label><select id="historyTrack" aria-label="選択した日の競馬場"></select></div><p id="historySelectionInfo" class="muted history-selection" aria-live="polite"></p><p id="historyLoadError" class="muted error hidden" role="alert"></p></section><div id="historyResults" class="hidden"><section class="card"><h2>保存済みの履歴</h2><p class="muted">この一覧にはログインした本人の記録だけが表示されます。</p><div class="row"><button id="reload">更新</button><span id="count" class="muted"></span></div><div id="list"></div></section>
 <section class="card"><h2>当日ラップ履歴</h2><p class="muted">ゆ馬場で取得した芝レースのラップを日付・競馬場ごとに表示します（この端末の保存分）。</p><div class="row"><button type="button" id="lapHistoryReload">更新</button><span id="lapHistoryCount" class="muted"></span></div><div id="lapHistoryList"></div></section></div><section id="historyEditor" class="card hidden"><h2 id="editorTitle">履歴を編集</h2><div class="grid"><div><label for="date">日付</label><input type="date" id="date"></div><div><label for="track">競馬場</label><select id="track"><option>札幌</option><option>函館</option><option>福島</option><option>新潟</option><option>東京</option><option>中山</option><option>中京</option><option>京都</option><option>阪神</option><option>小倉</option></select></div><div><label for="condition">馬場状態（JRA）</label><input id="condition" readonly placeholder="取得データ未登録"></div><div><label for="cushion">クッション値（JRA）</label><input id="cushion" readonly placeholder="取得データ未登録"></div><div><label for="moistureFinish">含水率 G前（JRA）</label><input id="moistureFinish" readonly placeholder="取得データ未登録"></div><div><label for="moistureCorner">含水率 4角（JRA）</label><input id="moistureCorner" readonly placeholder="取得データ未登録"></div><div><label for="clock">時計レベル</label><select id="clock"><option value="">未設定</option></select></div></div>
 <label for="analysis">分析メモ</label><textarea id="analysis" placeholder="馬場傾向・修正した理由など"></textarea>
 <h3>コース図の状態</h3><p class="muted">色分け・直線グリップをこの画面で編集して保存できます。保存後も再編集できます。</p><div class="coursePreview"><svg id="savedCourse" viewBox="0 0 1000 650" role="img" aria-label="保存する芝コースの負荷・グリップ図"><rect width="1000" height="650" rx="14" fill="#f8fbf7"/><g id="savedCourseLines"></g><g id="savedCourseGrips"></g><text x="500" y="325" text-anchor="middle" fill="#2e6247" font-size="26" font-weight="bold" id="courseCaption">東京</text></svg></div><div id="courseTools" class="courseTools"></div><p class="courseHint">負荷：なし（緑）／軽／やや軽／中／強（赤）。各区間の内・中・外を個別に指定できます。</p><div class="gripControls" id="gripControls"></div><div class="courseActions"><button id="importCurrent" type="button">現在のゆ馬場の設定を取り込む</button><button id="applyMain" type="button">この履歴をゆ馬場に反映する</button></div><p class="courseHint">「取り込む」はこの端末の現在の設定を編集欄へ読み込みます。「反映する」はこの履歴の設定をメイン画面に適用します（同じブラウザのみ）。</p><label for="settings">保存する負荷・グリップのJSON（確認用）</label><textarea id="settings" readonly></textarea>
@@ -26,35 +32,71 @@ if(!configured){$('setup').classList.remove('hidden');}else{
 const db=createSharedClient(CONFIG.url,CONFIG.anonKey);
 let user=null, records=[];
 const TRACKS=['札幌','函館','福島','新潟','東京','中山','中京','京都','阪神','小倉'];
-for(const track of TRACKS){const o=document.createElement('option');o.value=track;o.textContent=track;$('historyTrack').append(o)}
 function lapArchive(){try{return JSON.parse(localStorage.getItem('yubaba-official-laps-v1')||'{}')||{}}catch(e){return {}}}
-function availableDates(track){
- const days=new Set(records.filter(r=>r.track===track).map(r=>r.race_date));
- for(const key of Object.keys(lapArchive())){const [date,t]=key.split('|');if(t===track&&Object.keys(lapArchive()[key]||{}).length)days.add(date)}
- return [...days].sort((a,b)=>b.localeCompare(a));
+const today=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Tokyo'});
+const dateKey=(year,month,day)=>String(year)+'-'+String(month+1).padStart(2,'0')+'-'+String(day).padStart(2,'0');
+let calendarMonth=today().slice(0,7),historyDays=new Map(),calendarInitialized=false;
+function buildHistoryDays(){
+ const days=new Map();
+ function add(date,track){if(!/^\d{4}-\d{2}-\d{2}$/.test(date||'')||!TRACKS.includes(track))return;if(!days.has(date))days.set(date,new Set());days.get(date).add(track)}
+ for(const r of records)add(r.race_date,r.track);
+ for(const [key,value] of Object.entries(lapArchive())){const [date,track]=key.split('|');if(Object.keys(value||{}).length)add(date,track)}
+ return days;
+}
+function renderCalendar(){
+ const [year,mon]=calendarMonth.split('-').map(Number),month=mon-1,root=$('historyCalendar');
+ $('calendarMonth').textContent=year+'年 '+mon+'月';root.replaceChildren();
+ for(const label of ['日','月','火','水','木','金','土']){const el=document.createElement('div');el.className='calendar-weekday';el.textContent=label;root.append(el)}
+ const first=new Date(year,month,1).getDay(),last=new Date(year,month+1,0).getDate();
+ for(let i=0;i<first;i++){const blank=document.createElement('div');blank.className='calendar-blank';blank.setAttribute('aria-hidden','true');root.append(blank)}
+ let count=0;
+ for(let day=1;day<=last;day++){
+  const date=dateKey(year,month,day),tracks=historyDays.get(date),weekday=(first+day-1)%7,button=document.createElement('button');
+  button.type='button';button.className='calendar-day'+(tracks?.size?' has-record':'')+(weekday===0?' sun':weekday===6?' sat':'');
+  button.dataset.date=date;button.setAttribute('aria-pressed',String($('historyDate').value===date));
+  button.setAttribute('aria-label',date+(tracks?.size?' '+[...tracks].join('、')+'の記録あり':' 記録なし'));
+  const num=document.createElement('span');num.className='day-number';num.textContent=day;button.append(num);
+  if(tracks?.size){count++;const marker=document.createElement('span');marker.className='calendar-marker';marker.textContent=tracks.size+'場';button.append(marker)}
+  button.addEventListener('click',()=>{selectHistoryDate(date);root.querySelector('[data-date="'+date+'"]')?.focus({preventScroll:true})});root.append(button);
+ }
+ $('calendarMonthCount').textContent=count+'日分の記録';
+ $('calendarLatest').disabled=!historyDays.size;
+}
+function selectHistoryDate(date,preferredTrack=$('historyTrack').value){
+ $('historyDate').value=date;
+ const tracks=TRACKS.filter(t=>historyDays.get(date)?.has(t));
+ $('historyTrack').replaceChildren();
+ for(const track of tracks){const option=document.createElement('option');option.value=track;option.textContent=track;$('historyTrack').append(option)}
+ if(tracks.includes(preferredTrack))$('historyTrack').value=preferredTrack;
+ $('calendarTrack').classList.toggle('hidden',!tracks.length);
+ showHistorySelection();renderCalendar();
 }
 function updateHistoryNavigation(keepDate=true){
- const track=$('historyTrack').value,previous=keepDate?$('historyDate').value:'',days=track?availableDates(track):[];
- $('historyDate').replaceChildren();
- const first=document.createElement('option');first.value='';first.textContent=track?(days.length?'日付を選択':'保存済みの日付はありません'):'先に競馬場を選択';$('historyDate').append(first);
- for(const day of days){const option=document.createElement('option');option.value=day;option.textContent=day;$('historyDate').append(option)}
- $('historyDate').disabled=!days.length;
- if(days.includes(previous))$('historyDate').value=previous;
- showHistorySelection();
+ historyDays=buildHistoryDays();
+ const latest=[...historyDays.keys()].sort().at(-1)||'';
+ const previous=keepDate?$('historyDate').value:'';
+ const date=previous||(calendarInitialized?'':latest);
+ if(!calendarInitialized||!keepDate)calendarMonth=(date||latest||today()).slice(0,7);
+ calendarInitialized=true;selectHistoryDate(date);
 }
+function moveCalendarMonth(offset){
+ const [y,m]=calendarMonth.split('-').map(Number),d=new Date(y,m-1+offset,1);
+ calendarMonth=dateKey(d.getFullYear(),d.getMonth(),1).slice(0,7);renderCalendar();
+}
+$('calendarPrev').onclick=()=>moveCalendarMonth(-1);
+$('calendarNext').onclick=()=>moveCalendarMonth(1);
+$('calendarLatest').onclick=()=>{const date=[...historyDays.keys()].sort().at(-1);if(date){calendarMonth=date.slice(0,7);selectHistoryDate(date)}};
 function showHistorySelection(){
  const track=$('historyTrack').value,date=$('historyDate').value,chosen=!!(track&&date);
  $('historyResults').classList.toggle('hidden',!chosen);
  $('historyEditor').classList.toggle('hidden',!chosen);
- $('historySelectionInfo').textContent=!track?'競馬場を選んでください。':!date?'日付を選んでください。':track+'｜'+date;
+ $('historySelectionInfo').textContent=!date?'日付を選んでください。':!track?date+'｜記録はありません。':date+'｜'+track;
  if(!chosen)return;
  const found=records.find(r=>r.track===track&&r.race_date===date);
  fill(found||{track,race_date:date});
- renderSavedRecords();
- renderLapHistory();
+ renderSavedRecords();renderLapHistory();
 }
-$('historyTrack').addEventListener('change',()=>updateHistoryNavigation(false));
-$('historyDate').addEventListener('change',showHistorySelection);
+$('historyTrack').addEventListener('change',showHistorySelection);
 function renderSavedRecords(){
  const track=$('historyTrack').value,date=$('historyDate').value,items=records.filter(r=>r.track===track&&r.race_date===date);
  $('count').textContent=items.length+'件';$('list').replaceChildren();
@@ -84,7 +126,7 @@ function renderLapHistory(){
   root.append(details);
  }
 }
-$('lapHistoryReload').onclick=renderLapHistory;
+$('lapHistoryReload').onclick=()=>{historyDays=buildHistoryDays();renderCalendar();renderLapHistory()};
 
 function msg(t,err=false){$('status').textContent=t;$('status').classList.toggle('error',err)}
 
@@ -132,13 +174,23 @@ function updateOfficialFields(){
 }
 for(const id of ['date','track'])$(id).addEventListener('change',()=>{for(const k of ['condition','cushion','moistureFinish','moistureCorner'])$(k).value='';updateOfficialFields()});
 function fill(r){$('date').value=r?.race_date||new Date().toLocaleDateString('sv-SE');$('track').value=r?.track||'東京';const j=r?.jra_data||{};for(const k of ['condition','cushion','moistureFinish','moistureCorner'])$(k).value=j[k]??'';$('clock').value=r?.analysis?.clock||'';$('analysis').value=r?.analysis?.memo||'';setDiagram(r?.analysis?.loadBySegment,r?.analysis?.grip);updateOfficialFields();msg('');}
-async function load(){const {data,error}=await db.from('track_records').select('*').order('race_date',{ascending:false}).limit(500);if(error){msg('履歴を読み込めません: '+error.message,true);return}records=data||[];updateHistoryNavigation(true)}
-async function sync(session){user=session?.user||null;$('auth').classList.toggle('hidden',!!user);$('app').classList.toggle('hidden',!user);if(user){$('userLabel').textContent=user.email||'ログイン中';await load();} }
+async function load(){
+ const activeUser=user?.id;if(!activeUser)return;
+ const all=[];let offset=0;
+ while(true){
+  const {data,error}=await db.from('track_records').select('*').eq('user_id',activeUser).order('race_date',{ascending:false}).order('track',{ascending:true}).range(offset,offset+499);
+  if(user?.id!==activeUser)return;
+  if(error){$('historyLoadError').textContent='履歴を読み込めません: '+error.message;$('historyLoadError').classList.remove('hidden');return}
+  const page=data||[];all.push(...page);if(page.length<500)break;offset+=page.length;
+ }
+ $('historyLoadError').classList.add('hidden');records=all;updateHistoryNavigation(true);
+}
+async function sync(session){user=session?.user||null;$('auth').classList.toggle('hidden',!!user);$('app').classList.toggle('hidden',!user);if(user){$('userLabel').textContent=user.email||'ログイン中';await load();}else{records=[];historyDays=new Map();calendarInitialized=false;$('historyDate').value='';$('historyTrack').replaceChildren();} }
 $('login').onclick=async()=>{const {error}=await db.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});if(error)alert(error.message)};
 $('logout').onclick=async()=>{await db.auth.signOut();await sync(null)};
 $('reload').onclick=load;
-$('save').onclick=async()=>{if(!user)return;const date=$('date').value,track=$('track').value;if(!/^20\d{2}-\d{2}-\d{2}$/.test(date))return msg('日付を確認してください',true);const old=records.find(r=>r.race_date===date&&r.track===track);const analysis={...(old?.analysis||{}),clock:$('clock').value,memo:$('analysis').value,loadBySegment:diagramLoad,grip:diagramGrip};const payload={user_id:user.id,race_date:date,track,analysis,jra_data:old?.jra_data||{}};$('save').disabled=true;const {error}=await db.from('track_records').upsert(payload,{onConflict:'user_id,race_date,track'});$('save').disabled=false;if(error)return msg('保存に失敗しました: '+error.message,true);msg('保存しました');await load()};
-setDiagram(null,null);db.auth.onAuthStateChange((event,session)=>{if(event==='SIGNED_OUT')sync(null);else if(event==='SIGNED_IN'&&session?.user?.id!==user?.id)setTimeout(()=>sync(session),0)});
+$('save').onclick=async()=>{if(!user)return;const date=$('date').value,track=$('track').value;if(!/^20\d{2}-\d{2}-\d{2}$/.test(date))return msg('日付を確認してください',true);const old=records.find(r=>r.race_date===date&&r.track===track);const analysis={...(old?.analysis||{}),clock:$('clock').value,memo:$('analysis').value,loadBySegment:diagramLoad,grip:diagramGrip};const payload={user_id:user.id,race_date:date,track,analysis,jra_data:old?.jra_data||{}};$('save').disabled=true;const {error}=await db.from('track_records').upsert(payload,{onConflict:'user_id,race_date,track'});$('save').disabled=false;if(error)return msg('保存に失敗しました: '+error.message,true);$('historyDate').value=date;calendarMonth=date.slice(0,7);await load();selectHistoryDate(date,track);msg('保存しました')};
+renderCalendar();setDiagram(null,null);db.auth.onAuthStateChange((event,session)=>{if(event==='SIGNED_OUT')sync(null);else if(event==='SIGNED_IN'&&session?.user?.id!==user?.id)setTimeout(()=>sync(session),0)});
 const {data:{session}}=await db.auth.getSession();await sync(session);
 }
 </script></body></html>
