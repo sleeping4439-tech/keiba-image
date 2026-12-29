@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T02:20:38.790718+00:00",
+  "updatedAt": "2026-12-29T03:10:50.296477+00:00",
   "horses": [
     {
       "horseId": "2022103639",
@@ -211,6 +211,17 @@
       "name": "マスカレードボール",
       "races": [
         {
+          "date": "2026-12-27",
+          "name": "有馬記念(GI)",
+          "course": "中山",
+          "surface": "芝",
+          "distance": "2500",
+          "finish": "10",
+          "time": "2:34.5",
+          "last3f": "37.9",
+          "positions": "7-9-7-12"
+        },
+        {
           "date": "2026-11-29",
           "name": "ジャパンC(GI)",
           "course": "東京",
@@ -349,6 +360,17 @@
       "name": "リサナウト",
       "races": [
         {
+          "date": "2026-12-13",
+          "name": "阪神ジュベナイルF(GI)",
+          "course": "阪神",
+          "surface": "芝",
+          "distance": "1600",
+          "finish": "10",
+          "time": "1:34.0",
+          "last3f": "33.8",
+          "positions": "11-12"
+        },
+        {
           "date": "2026-09-27",
           "name": "サフラン賞(1勝クラス)",
           "course": "中山",
@@ -376,27 +398,27 @@
   "status": [
     {
       "name": "カーヌスティ",
-      "state": "error",
-      "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/horse/result/2022103639/",
-      "checkedAt": "2026-12-22T02:20:30.747702+00:00"
+      "state": "ok",
+      "raceCount": 18,
+      "checkedAt": "2026-12-29T03:10:38.102670+00:00"
     },
     {
       "name": "ダノンデサイル",
       "state": "error",
-      "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/?pid=horse_list&word=%E3%83%80%E3%83%8E%E3%83%B3%E3%83%87%E3%82%B5%E3%82%A4%E3%83%AB",
-      "checkedAt": "2026-12-22T02:20:38.790680+00:00"
+      "reason": "Horse search returned 0 exact IDs; manual ID confirmation required",
+      "checkedAt": "2026-12-29T03:10:50.296438+00:00"
     },
     {
       "name": "マスカレードボール",
-      "state": "error",
-      "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/horse/result/2022105519/",
-      "checkedAt": "2026-12-22T02:20:26.725322+00:00"
+      "state": "ok",
+      "raceCount": 13,
+      "checkedAt": "2026-12-29T03:10:33.746778+00:00"
     },
     {
       "name": "リサナウト",
-      "state": "error",
-      "reason": "403 Client Error: Forbidden for url: https://db.netkeiba.com/horse/result/2024106301/",
-      "checkedAt": "2026-12-22T02:20:34.768994+00:00"
+      "state": "ok",
+      "raceCount": 3,
+      "checkedAt": "2026-12-29T03:10:42.290240+00:00"
     }
   ]
 }
