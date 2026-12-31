@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T09:48:15.070Z",
+  "updatedAt": "2026-12-31T11:58:16.541Z",
   "horses": [
     {
       "horseId": "2022103639",
@@ -465,6 +465,78 @@
           "positions": "4-4-4-4"
         }
       ]
+    },
+    {
+      "horseId": "2020105773",
+      "name": "コスモフリーゲン",
+      "races": [
+        {
+          "date": "2025-08-31",
+          "name": "新潟記念",
+          "course": "新潟",
+          "surface": "芝",
+          "distance": "2000",
+          "finish": "9",
+          "time": "1:58.4",
+          "last3f": "33.6",
+          "positions": "1-1"
+        },
+        {
+          "date": "2025-07-13",
+          "name": "七夕賞",
+          "course": "福島",
+          "surface": "芝",
+          "distance": "2000",
+          "finish": "1",
+          "time": "2:00.5",
+          "last3f": "36.0",
+          "positions": "1-1-1-1"
+        },
+        {
+          "date": "2025-04-20",
+          "name": "サンシャインS",
+          "course": "中山",
+          "surface": "芝",
+          "distance": "2200",
+          "finish": "1",
+          "time": "2:10.4",
+          "last3f": "34.4",
+          "positions": "2-2-2-2"
+        },
+        {
+          "date": "2024-01-14",
+          "name": "4歳以上2勝クラス",
+          "course": "中山",
+          "surface": "芝",
+          "distance": "2200",
+          "finish": "1",
+          "time": "2:12.7",
+          "last3f": "35.8",
+          "positions": "1-1-1-1"
+        },
+        {
+          "date": "2023-12-16",
+          "name": "高山特別",
+          "course": "中京",
+          "surface": "芝",
+          "distance": "2200",
+          "finish": "1",
+          "time": "2:14.1",
+          "last3f": "34.8",
+          "positions": "2-2-2-2"
+        },
+        {
+          "date": "2023-03-26",
+          "name": "3歳未勝利",
+          "course": "中山",
+          "surface": "芝",
+          "distance": "1800",
+          "finish": "1",
+          "time": "1:53.9",
+          "last3f": "37.4",
+          "positions": "11-11-8-5"
+        }
+      ]
     }
   ],
   "status": [
@@ -497,6 +569,12 @@
       "state": "ok",
       "raceCount": 6,
       "checkedAt": "2026-12-30T09:48:15.070Z"
+    },
+    {
+      "name": "コスモフリーゲン",
+      "state": "ok",
+      "raceCount": 6,
+      "checkedAt": "2026-12-31T11:58:16.541Z"
     }
   ]
 }
